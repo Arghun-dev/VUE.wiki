@@ -74,3 +74,5 @@ var app = new Vue({
   }
 })
 ```
+
+@submit, @keyup.enter and so on...
