@@ -8,7 +8,7 @@ index.html
   </ul>
 
   <ul>
-    <li v-for='product in products'>{{ product.productName }}</li>
+    <li v-for='product in products' :key='product.productId'>{{ product.productName }}</li>
   </ul>
 ```
 
