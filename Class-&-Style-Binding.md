@@ -119,3 +119,14 @@ data: {
   inStock: false
 }
 ```
+
+# Class Bindings (Conditionals)
+
+```js
+<div :class="[isActive ? 'activeClass' : '']"></div>
+
+data: {
+  isActive: true,
+  activeClass: 'active'
+}
+```
