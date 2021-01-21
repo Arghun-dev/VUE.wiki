@@ -1,4 +1,4 @@
-# v-on:click
+# v-on:click OR @click
 
 index.html
 
