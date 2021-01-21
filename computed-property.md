@@ -19,7 +19,9 @@ var app = new Vue({
       lastName: 'mousanezhad'
    },
    computed: {
-      title: this.firstName + ' ' + this.lastName
+      title() {
+         return this.firstName + ' ' + this.lastName
+      }
    }
 })
 ```
